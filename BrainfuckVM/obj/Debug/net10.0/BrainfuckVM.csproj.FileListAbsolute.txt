@@ -1,0 +1,14 @@
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\bin\Debug\net10.0\BrainfuckVM.exe
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\bin\Debug\net10.0\BrainfuckVM.deps.json
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\bin\Debug\net10.0\BrainfuckVM.runtimeconfig.json
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\bin\Debug\net10.0\BrainfuckVM.dll
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\bin\Debug\net10.0\BrainfuckVM.pdb
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\obj\Debug\net10.0\BrainfuckVM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\obj\Debug\net10.0\BrainfuckVM.AssemblyInfoInputs.cache
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\obj\Debug\net10.0\BrainfuckVM.AssemblyInfo.cs
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\obj\Debug\net10.0\BrainfuckVM.csproj.CoreCompileInputs.cache
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\obj\Debug\net10.0\BrainfuckVM.dll
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\obj\Debug\net10.0\refint\BrainfuckVM.dll
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\obj\Debug\net10.0\BrainfuckVM.pdb
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\obj\Debug\net10.0\BrainfuckVM.genruntimeconfig.cache
+C:\Users\yoeri\Documents\Visual Studio 2026\proyects\BrainfuckVM\BrainfuckVM\obj\Debug\net10.0\ref\BrainfuckVM.dll
